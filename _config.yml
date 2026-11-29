@@ -26,18 +26,12 @@ github_username:  BarrettOlson
 # Build settings
 markdown: kramdown
 theme: jekyll-theme-cayman
-plugins_dir:
+plugins:
   - jekyll-feed
-collections:
-  notes:
-    description: "Notes for engr101" 
-    permalink: /notes/:year/:month/:day/:title
-    output: true
-
-
 exclude:
   - bin
   - Gemfile
   - Gemfile.lock
-  - archive/cv.md
-  - archive/assets/BarrettOlsonResume.pdf
+  - README.md
+  - vendor
+  - .bundle
